@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0d6efd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+}
+
+.teams input {
+    width: 45%;
+    padding: 8px;
+    margin: 5px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.team p {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.reset {
+    margin-top: 20px;
+    background: red;
+    color: white;
+}
+
+#message {
+    margin-top: 10px;
+    color: green;
+}

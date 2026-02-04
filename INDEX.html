@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Live Score Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Live Score Tracker</h1>
+
+    <div class="teams">
+        <input type="text" id="teamA" placeholder="Team A Name">
+        <input type="text" id="teamB" placeholder="Team B Name">
+    </div>
+
+    <div class="scoreboard">
+        <div class="team">
+            <h2 id="teamAName">Team A</h2>
+            <p id="scoreA">0</p>
+            <button onclick="addScore('A')">Add Goal</button>
+        </div>
+
+        <div class="team">
+            <h2 id="teamBName">Team B</h2>
+            <p id="scoreB">0</p>
+            <button onclick="addScore('B')">Add Goal</button>
+        </div>
+    </div>
+
+    <button class="reset" onclick="resetScore()">Reset Match</button>
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
